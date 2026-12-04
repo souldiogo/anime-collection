@@ -5,7 +5,7 @@
 
 Minha coleção pessoal de animes.
 
-<img src="banner.png" width="100%" alt="Anime Collection"/>
+<img src="https://github.com/souldiogo/souldiogo/blob/95e1f6f70b18deda1ef4273bc69887540134772e/banner_anime.png" width="100%" alt="Anime Collection"/>
 
 <br>
 
