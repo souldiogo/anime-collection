@@ -32,13 +32,6 @@ O projeto combina meu interesse pelo universo dos animes com meus conhecimentos 
 - Layout responsivo para diferentes dispositivos.
 - Desenvolvimento utilizando tecnologias web.
 
-## Tecnologias utilizadas
-
-| Tecnologia | Finalidade |
-|---|---|
-| HTML5 | Estrutura das páginas |
-| CSS3 | Estilização e responsividade |
-| JavaScript | Interatividade |
 
 ## Objetivo
 
